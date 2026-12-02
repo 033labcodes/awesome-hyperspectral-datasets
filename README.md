@@ -4,6 +4,7 @@
 
 | Name | Year | Task | URL | #Images | Size (WxH) | #Bands | Wavelength | Spectral Resolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SWR-Bench[^47] | 2026 | unmixing<br>segmentation<br>novel view synthesis | [https://huggingface.co/datasets/ming0531/SWR-Bench](https://huggingface.co/datasets/ming0531/SWR-Bench) | 2364 | 960x540 | 64 | 420-980 | 8.89 |
 | Pinot Noir maturity status HS Dataset[^1] | 2025 | regression | [https://github.com/hlyu821/GANs](https://github.com/hlyu821/GANs) | 9 | - (1800 pixel) | 186 | 406.8-995.8 | 3.26 |
 | HSOD-BIT-V2[^2] | 2025 | salient object detection | [https://github.com/QYH-BIT/HSOD-BIT-V2?tab=readme-ov-file](https://github.com/QYH-BIT/HSOD-BIT-V2?tab=readme-ov-file) | 500 | 1240x1680 | 200 | 400-1000 | 3 |
 | hyperspectral image datasets-almond, pistachio, and garlic stems[^3] | 2024 | anomaly detection | [https://ieee-dataport.org/documents/anomaly-detection-hyperspectral-imaging-food-safety-inspection](https://ieee-dataport.org/documents/anomaly-detection-hyperspectral-imaging-food-safety-inspection) | 12? | 400x512 | 224 | 400-1000 | - |
@@ -149,6 +150,8 @@
 [^45]: A. Picon, O. Ghita, P. M. Iriondo, A. Bereciartua and P. F. Whelan, "Automation of waste recycling using hyperspectral image analysis," 2010 IEEE 15th Conference on Emerging Technologies & Factory Automation (ETFA 2010), Bilbao, Spain, 2010, pp. 1-4, doi: 10.1109/ETFA.2010.5641201.
 
 [^46]: F. Yasuma, T. Mitsunaga, D. Iso and S. K. Nayar, "Generalized Assorted Pixel Camera: Postcapture Control of Resolution, Dynamic Range, and Spectrum," in IEEE Transactions on Image Processing, vol. 19, no. 9, pp. 2241-2253, Sept. 2010, doi: 10.1109/TIP.2010.2046811.
+
+[^47]: C.-M. Lee, Y.-J. Hsiao, M.-C. Chang, X. Li, Y.-L. Liu, and C.-C. Hsu, "Spectral World Renderer: Unified 3D Hyperspectral Unmixing," arXiv preprint arXiv:2610.19520, 2026. [Online]. Available: https://arxiv.org/abs/2610.19520
 
 ## Contact Information
 This repository is maintained by the **[Visual Perception and Recognition Laboratory (VPRL)](https://033lab.org/#)** at Tokyo Denki University.
